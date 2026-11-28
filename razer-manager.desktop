@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Razer Manager
+GenericName=Mouse Settings
+GenericName[de]=Maus-Einstellungen
+Comment=Configure Razer mice (DPI, buttons, lighting) – no kernel module, works with Secure Boot
+Comment[de]=Razer-Maus einstellen (DPI, Tasten, Beleuchtung) – ohne Kernelmodul, funktioniert mit Secure Boot
+Exec=razer-manager
+Icon=input-mouse
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=Razer;Mouse;DPI;Basilisk;Macro;RGB;
+Keywords[de]=Razer;Maus;DPI;Basilisk;Makro;RGB;

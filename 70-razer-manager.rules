@@ -1,0 +1,3 @@
+# Razer Manager: access to Razer devices (hidraw) for the logged-in user only – no kernel module needed
+# Razer Manager: Zugriff auf Razer-Geräte (hidraw) nur für den angemeldeten Benutzer – ohne Kernelmodul
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1532", TAG+="uaccess"

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "razer-manager"
+version = "1.0.0"
+description = "Configure Razer mice on Linux without a kernel module (works with Secure Boot)"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.10"
+keywords = ["razer", "mouse", "linux", "secure-boot", "basilisk", "hidraw"]
+classifiers = [
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Environment :: X11 Applications :: Qt",
+    "Topic :: System :: Hardware",
+]
+dependencies = ["PyQt6"]
+
+[project.optional-dependencies]
+music = ["numpy"]
+
+[project.scripts]
+razer-manager-cli = "razer_manager.cli:main"
+
+[project.gui-scripts]
+razer-manager = "razer_manager.gui:main"
+
+[project.urls]
+Homepage = "https://github.com/1klausimausi1/razer-manager"
+
+[tool.setuptools]
+packages = ["razer_manager"]
